@@ -1,0 +1,14 @@
+{
+  "name": "tierfall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Account-free multiplayer rarity trivia",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
