@@ -1,8 +1,8 @@
 FROM node:22-alpine
 WORKDIR /app
-COPY package.json server.js ./
-COPY public ./public
-ENV NODE_ENV=production
+RUN apk add --no-cache unzip
+COPY Tierfall-website.zip /app/
+RUN unzip Tierfall-website.zip
+WORKDIR /app/tierfall
 EXPOSE 3000
-USER node
-CMD ["node","server.js"]
+CMD ["node", "server.js"]
